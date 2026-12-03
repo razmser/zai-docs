@@ -66,7 +66,7 @@ Generated files are replaced by the next successful sync. Original content belon
 - [GLM-5.3](guides/llm/glm-5.3.md)
 - [GLM-5.4](guides/llm/glm-5.4.md)
 - [Core Parameters](guides/overview/concept-param.md)
-- [Migrate to GLM-5.3](guides/overview/migrate-to-glm-new.md)
+- [Migrate to GLM-5.4](guides/overview/migrate-to-glm-new.md)
 - [Overview](guides/overview/overview.md)
 - [Pricing](guides/overview/pricing.md)
 - [Quick Start](guides/overview/quick-start.md)
