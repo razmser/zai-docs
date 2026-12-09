@@ -2,7 +2,7 @@
 
 Markdown mirror of [Z.ai's documentation](https://docs.z.ai/guides/overview/quick-start).
 
-Contains **69 pages**, discovered from the [page index](https://docs.z.ai/llms.txt) and [supplementary index](https://docs.z.ai/sitemap.xml).
+Contains **70 pages**, discovered from the [page index](https://docs.z.ai/llms.txt) and [supplementary index](https://docs.z.ai/sitemap.xml).
 
 Links to mirrored pages point to local files; external links and images remain online. Code examples and OpenAPI blocks are preserved.
 
@@ -75,6 +75,7 @@ Generated files are replaced by the next successful sync. Original content belon
 - [GLM-5.3-Flash/FlashX](guides/vlm/glm-5.3-flash.md)
 - [GLM-OCR](guides/vlm/glm-ocr.md)
 - [FAQ](help/faq.md)
+- [Credits Pack Terms of Service](legal-agreement/credits-pack.md)
 - [Privacy Policy](legal-agreement/privacy-policy.md)
 - [Subscriptions, Fees, and Payment](legal-agreement/subscription-terms.md)
 - [Terms of Use](legal-agreement/terms-of-use.md)
